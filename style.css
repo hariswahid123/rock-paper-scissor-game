@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1f1c2c, #928dab); /* dark gradient */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card design */
+.card {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Heading */
+.card h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+/* Buttons */
+.play-btn {
+  background: #6a11cb; /* purple */
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px 0;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+.play-btn:hover {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transform: translateY(-3px);
+}
+.card h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #6a11cb; /* purple tone */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; /* gradient text */
+  animation: glow 2s infinite alternate;
+}
+
+/* Glow effect */
+@keyframes glow {
+  from {
+    text-shadow: 2px 2px 8px rgba(106, 17, 203, 0.5);
+  }
+  to {
+    text-shadow: 2px 2px 20px rgba(37, 117, 252, 0.8);
+  }
+}
